@@ -99,7 +99,7 @@
         {
           "rot": "Terminal · clonar e conferir os agentes",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/inematds/loop-r ~/projetos/loop-r\ncd ~/projetos/loop-r\nls .claude/agents/*.md | wc -l\ngrep -h '^description:' .claude/agents/*.md | cut -c1-110"
+          "conteudo": "git clone https://github.com/linnoff88-dev/arckhe-loop-r ~/projetos/loop-r\ncd ~/projetos/loop-r\nls .claude/agents/*.md | wc -l\ngrep -h '^description:' .claude/agents/*.md | cut -c1-110"
         },
         {
           "rot": "Terminal · ler o exemplo (dados sintéticos)",
@@ -242,10 +242,10 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "LOOP-R no GitHub (framework, agentes, exemplo)", "href": "https://github.com/inematds/loop-r", "icone": "git" },
-        { "t": "Guia do LOOP-R", "href": "https://inematds.github.io/loop-r/guia/", "icone": "camadas" },
-        { "t": "LOOP-R em vídeo: 5 trilhas, PT/EN/ES", "href": "https://inematds.github.io/loop-r/videos/", "icone": "video" },
-        { "t": "Curso 5 da formação: o loop que aprende (promoção e rollback)", "href": "https://inematds.github.io/loop-r-eng-aprende-v72/", "icone": "grafico" }
+        { "t": "LOOP-R no GitHub (framework, agentes, exemplo)", "href": "https://github.com/linnoff88-dev/arckhe-loop-r", "icone": "git" },
+        { "t": "Guia do LOOP-R", "href": "https://linnoff88-dev.github.io/arckhe-loop-r/guia/", "icone": "camadas" },
+        { "t": "LOOP-R em vídeo: 5 trilhas, PT/EN/ES", "href": "https://linnoff88-dev.github.io/arckhe-loop-r/videos/", "icone": "video" },
+        { "t": "Curso 5 da formação: o loop que aprende (promoção e rollback)", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-aprende-v72/", "icone": "grafico" }
       ]
     }
   ]
