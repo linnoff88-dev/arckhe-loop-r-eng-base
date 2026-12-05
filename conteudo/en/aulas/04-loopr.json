@@ -5,7 +5,7 @@
   "titulo": "LOOP-R: the five letters and the nine agents",
   "titulo_curto": "LOOP-R: letters and agents",
   "minutos": 18,
-  "lead": "An agent that evaluates its own work tends to approve itself. LOOP-R, the open INEMA framework that gives this track its name, solves this by separating roles: nine agents, each with what it reads, what it writes, what it decides and what it never does. The five letters give the order of the method. Here you see the design; promoting and rolling back versions belongs to course 5.",
+  "lead": "An agent that evaluates its own work tends to approve itself. LOOP-R, the open ARCKHÉ framework that gives this track its name, solves this by separating roles: nine agents, each with what it reads, what it writes, what it decides and what it never does. The five letters give the order of the method. Here you see the design; promoting and rolling back versions belongs to course 5.",
   "objetivo": "explain the letters L-O-O-P-R and the contract of the nine agents (reads, writes, decides, never does) and say why the one who does doesn't evaluate.",
   "competencias": [
     "explicar-metodo-loop-r",

@@ -6,7 +6,7 @@
   "sub": "LOOP-R Engineering Track · course 0",
   "volta": {
     "t": "LOOP-R Engineering Area",
-    "href": "https://eventos.inema.pro/loop-r-engenharia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-ai/"
   },
   "lado_card": {
     "rot": "The framework behind the track",
@@ -15,7 +15,7 @@
     "link": "Open the LOOP-R guide",
     "href": "https://linnoff88-dev.github.io/arckhe-loop-r/guia/"
   },
-  "rodape": "ARCKHÉ · open and free content · INEMA Learning v7.2 format · LOOP-R Engineering Track, course 0 of 6 · <a href=\"https://eventos.inema.pro/loop-r-engenharia/\">eventos.inema.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-loop-r\">LOOP-R on GitHub</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-execucao-longa\">execucao-longa kit on GitHub</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a>",
+  "rodape": "ARCKHÉ · open and free content · ARCKHÉ Learning v7.2 format · LOOP-R Engineering Track, course 0 of 6 · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/">eventos.arckhé.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-loop-r\">LOOP-R on GitHub</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-execucao-longa\">execucao-longa kit on GitHub</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">arckhé.club</a>",
   "videos": {
     "ai-harness": {
       "titulo": "AI harness: who does the AI's work",
@@ -69,7 +69,7 @@
     "cta": "Start with lesson 1",
     "cta2": {
       "t": "See the track area",
-      "href": "https://eventos.inema.pro/loop-r-engenharia/"
+      "href": "https://linnoff88-dev.github.io/arckhe-ai/"
     },
     "capa_alt": "Dark workbench with a braided cable looped in a knot, a laptop showing a terminal, and a panel with two gauges.",
     "numeros": [
